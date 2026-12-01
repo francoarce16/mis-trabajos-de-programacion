@@ -3,18 +3,17 @@
 <html lang="en" dir="ltr">
 
   <head>
-
     <meta charset="utf-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
 
     <title></title>
-
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet"href="css/estilos.css">
 
-  </head>
 
+
+  </head>
   <body>
 
     <div class="galeria-imagenes">
@@ -46,77 +45,92 @@
 <a href="#footer"><button type="button" name="button">ir al mapa</button> </a>
 
     </nav>
+<section  class="carousel">
+  <div id="carouselStackedIndicators" class="carousel slide">
+  <div class="carousel-inner rounded-5">
+    <div class="carousel-item active">
+      <img src="./imagenes/pizza1.jpeg" class="d-block w-50" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="./imagenes/pizza2.jpeg" class="d-block w-50" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src=" ./imagenes/pizza3.jpeg" class="d-block w-50" alt="...">
+    </div>
+  </div>
+  <div class="d-flex justify-content-between align-items-center">
+    <div>
+      <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide="prev">
+        <span class="carousel-icon-prev" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide="next">
+        <span class="carousel-icon-next" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+  </div>
+</div>
+</section>
 
     <main class="contenedor-principal">
-  <section class="section">
-    <div class="ingredientes">
-      <h2 class="verde">ingredientes</h2>
-
-
-        <section>
-          <li class="blanco">500 gramos de harina 000</li>
-          <li class="blanco">25g de levadura fresca</li>
-          <li class="blanco">300ml de agua tibia </li>
-          <li class="blanco">10g de sal</li>
-          <li class="blanco">1 cucharada de sal y 2 cucharadas de aceite</li>
-          <li class="blanco">250g de pure de tomate,sal,oregano</li>
-          <li class="blanco">400g de mozarrella </li>
-          <li class="blanco">aceitunas</li>
-
-    </div>
-    <div class="preparacion">
-      <h2 class="blue">preparacion</h2>
-
-      <ol>
-
-        <li class="blanco">Mezclá la levadura, azúcar y un poco del agua tibia. Dejá reposar unos 5–10 minutos.</li>
-
-        <li class="blanco"> En un bowl poné la harina y la sal. Agregá la levadura, el resto del agua y el aceite.</li>
-
-        <li class="blanco">Amasá durante 8–10 minutos, hasta que quede una masa suave.</li>
-
-        <li class="blanco">Tapala y dejala descansar aproximadamente 1 hora, hasta que aumente bastante de tamaño.</li>
-
-        <li class="blanco">Dividí la masa en 2 bollos y estiralos en dos pizzeras aceitadas.</li>
-
-        <li class="blanco">Mezclá el tomate con un poco de sal, orégano y aceite. Ponelo sobre la masa.</li>
-
-        <li class="blanco">Cociná en horno bien caliente (220–250 °C) durante unos 8–12 minutos.</li>
-
-        <li class="blanco">Sacá la pizza, agregá la mozzarella y volvé a meterla hasta que el queso esté bien derretido y doradito.</li>
-
-      </section>
-
-      </ol>
-
-
-    </div>
-    <div class="fotos">
-      <div class="foto">
-        <<img class="pizzaimagen"src="https://marubotana.tv/uploads/2025/04/pizza-casera.webp" alt="imagen no disponible" width="400" height="300">>
-
-
+    <section class="section">
+      <div class="ingredientes">
+        <h2 class="verde">ingredientes</h2>
+        <ul>
+          <li class="text-danger">500 gramos de harina 000</li>
+          <li class="negro">25g de levadura fresca</li>
+          <li class="negro">300ml de agua tibia</li>
+          <li class="negro">10g de sal</li>
+          <li class="negro">1 cucharada de sal y 2 cucharadas de aceite</li>
+          <li class="negro">250g de pure de tomate,sal,oregano</li>
+          <li class="negro">400g de mozarrella</li>
+          <li class="negro">aceitunas</li>
+        </ul>
       </div>
-      <div class="foto">
-  <img class="pizzaimagen"src="https://media.elgourmet.com/recetas/cover/pizza_Mh3H4eanyBKEsStv1YclPWTf9OUqIi.png" alt="imagen no disponible" width="400" height="300">>
+      <a href="https://www.paulinacocina.net/masa-para-pizza/21499"><button type="button" class="btn-outline theme-danger">paulina cocina</button>
+</a>
+      <div class="preparacion">
+        <h2 class="blue">preparacion</h2>
+        <ol>
+          <li class="negro">Mezclá la levadura, azúcar y un poco del agua tibia. Dejá reposar unos 5–10 minutos.</li>
+          <li class="negro">En un bowl poné la harina y la sal. Agregá la levadura, el resto del agua y el aceite.</li>
+          <li class="negro">Amasá durante 8–10 minutos, hasta que quede una masa suave.</li>
+          <li class="negro">Tapala y dejala descansar aproximadamente 1 hora, hasta que aumente bastante de tamaño.</li>
+          <li class="negro">Dividí la masa en 2 bollos y estiralos en dos pizzeras aceitadas.</li>
+          <li class="negro">Mezclá el tomate con un poco de sal, orégano y aceite. Ponelo sobre la masa.</li>
+          <li class="negro">Cociná en horno bien caliente (220–250 °C) durante unos 8–12 minutos.</li>
+          <li class="negro">Sacá la pizza, agregá la mozzarella y volvé a meterla hasta que el queso esté bien derretido y doradito.</li>
+        </ol>
       </div>
-    </div>
-  </section>
 
-  <aside class="aside">
-    <div class="videos">
-      <iframe width="560" height="315" src="https://www.youtube.com/embed/IzZqdyUccWU?si=EyM-CIAad6lCIvUc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <div class="fotos">
+        <div class="foto">
+          <img class="pizzaimagen" src="https://marubotana.tv/uploads/2025/04/pizza-casera.webp" alt="imagen no disponible" width="400" height="300">
+        </div>
+        <div class="foto">
+          <img class="pizzaimagen" src="https://media.elgourmet.com/recetas/cover/pizza_Mh3H4eanyBKEsStv1YclPWTf9OUqIi.png" alt="imagen no disponible" width="400" height="300">
+        </div>
+      </div>
+    </section>
 
-    </div>
-    <div class="videos"><iframe width="560" height="315" src="https://www.youtube.com/embed/TsDNMnly-Cc?si=bmK3YSgtpzyQaDVB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-    </div>
-    <div class="videos">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/atKtlyhcRlM?si=bKuFwLnc2eW9sY0U" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    </div>
-  </aside>
-</main>
-
+    <aside class="aside">
+      <div class="videos">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/IzZqdyUccWU?si=EyM-CIAad6lCIvUc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <div class="videos">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/TsDNMnly-Cc?si=bmK3YSgtpzyQaDVB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <div class="videos">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/atKtlyhcRlM?si=bKuFwLnc2eW9sY0U" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+    </aside>
+  </main>
 
 
 <footer id="footer">
@@ -130,7 +144,7 @@
     <a target="_blank"  href="https://api.whatsapp.com">  <img class="redes" src="./imagenes/whatsapp.png" alt=""></a>
 
   </div>
-  <h2>web master franco duarte @franks_.16</h2>
+  <h2> web master franco duarte @franks_.16</h2>
   <br>
   <a href="#header">ir al inicio</a>
 
@@ -138,7 +152,7 @@
 
 
 
-
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
 
   </body>
 

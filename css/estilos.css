@@ -1,3 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=Snowburst+One&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Eater&display=swap');
+
 body { background-image:url(https://media.istockphoto.com/id/2173000363/es/vector/fondo-de-pantalla-de-rebanadas-de-pizza-sin-costuras.jpg?s=612x612&w=0&k=20&c=fOHLrjvJ2IR0KU9WMr9AEexv9yUT9FAIhSrazkF4REc=);
 background-attachment: fixed;
 
@@ -29,13 +33,37 @@ h1 {  color: #242320;
     text-decoration: underline;
 }
 
+
+.verde{
+  font-family: "Shantell Sans", cursive;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "BNCE" 0,
+    "INFM" 0,
+    "SPAC" 0;
+}
+
+
+
+
+
+
 .rojo {
     color: red;
 }
 
-.blanco {
+.negro {
     color: black;
 }
+
+.negro {
+  font-family: "Eater", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
 
 h1 {
     font-family: 'Monoton', cursive;
@@ -50,6 +78,22 @@ h1:hover {
     color: #E0A01D;
     background-color: #EDCD51;
 }
+
+h1{
+  font-family: "Snowburst One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+h2 {
+  font-family: "Snowburst One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
 
 header {
     background-color: #FAE78E;
@@ -92,17 +136,6 @@ header { display: flex;justify-content: space-around;
 
 
 
-        .ingredientes {
-            font-family: 'Lobster', cursive;
-            font-size: 22px;
-            text-align: left;
-            width: 100%;
-            margin-left: 0px;
-        }
-
-        .ingredientes * {
-            font-family: 'Lobster', cursive;
-        }
 
 
 
@@ -111,18 +144,6 @@ header { display: flex;justify-content: space-around;
 
 
 
-.preparacion {   font-family: 'Lobster', cursive;
-    font-size: 22px;
-    text-align: left;
-    width: 100%;
-    margin-left: 0px;
-    line-height: 1.5;
-}
-
-.preparacion * {
-  font-family: 'Lobster', cursive;
-    font-size: 22px;
-}
 
 
 
@@ -260,19 +281,31 @@ button:hover{background-color: #F5B356
 }
 
 
-.ingredientes {
-  width: 100%;
-  min-height: auto; /* Se adapta al contenido sin estirarse de más */
-  padding: 20px 28px; /* Más espacio interior para las viñetas */
-  border: 4px solid #fca326;
+
+
+
+
+/* Títulos de ingredientes y preparación */
+.ingredientes h2,
+.preparacion h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
 }
 
-.ingredientes ul,
-.ingredientes ol {
-  padding-left: 20px; /* Espacio para que no se corten los puntos de la lista */
-}
-
+/* Texto de la lista de ingredientes */
 .ingredientes li {
+  font-size: 26px;
+  line-height: 1.45;
   margin-bottom: 6px;
-  line-height: 1.4;
 }
+
+/* Texto de los pasos de preparación */
+.preparacion li {
+  font-size: 26px;
+  line-height: 1.5;
+  margin-bottom: 6px;
+}
+
+
+
+.carousel {  height: 50%;  }
