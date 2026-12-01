@@ -96,8 +96,8 @@ header { display: flex;justify-content: space-around;
             font-family: 'Lobster', cursive;
             font-size: 22px;
             text-align: left;
-            width: 20%;
-            margin-left: 30px;
+            width: 100%;
+            margin-left: 0px;
         }
 
         .ingredientes * {
@@ -114,8 +114,8 @@ header { display: flex;justify-content: space-around;
 .preparacion {   font-family: 'Lobster', cursive;
     font-size: 22px;
     text-align: left;
-    width: 60%;
-    margin-left: 30px;
+    width: 100%;
+    margin-left: 0px;
     line-height: 1.5;
 }
 
@@ -178,67 +178,87 @@ button:hover{background-color: #F5B356
 /* Contenedor general: coloca section a la izquierda y aside a la derecha */
 .contenedor-principal {
   display: flex;
+  flex-direction: row;
   gap: 16px;
   padding: 16px;
   align-items: stretch;
+  width: 100%;
 }
 
-/* Columna izquierda (borde beige / crema claro) */
 .section {
-  flex: 2;
+  flex: 7; /* Ocupa ~70% del ancho, igual que en la foto */
   display: flex;
   flex-direction: column;
   gap: 16px;
-  padding: 16px;
+  padding: 12px;
   border: 4px solid #eae2b7;
 }
 
 /* Borde naranja */
 .ingredientes {
-  min-height: 160px;
-  padding: 16px;
+  width: 100%;
+  min-height: 120px; /* Más bajito y ancho */
+  padding: 12px 24px;
   border: 4px solid #fca326;
 }
-
 /* Borde naranja */
 .preparacion {
+  width: 100%;
   min-height: 140px;
-  padding: 16px;
+  padding: 12px 24px;
   border: 4px solid #fca326;
 }
 
 /* Fila inferior dentro de section para las dos .foto */
 .fotos {
+  width: 100%;
   display: flex;
+  flex-direction: row;
   gap: 16px;
+  flex: 1; /* Hace que las fotos crezcan para llenar la parte inferior */
+
 }
 
 /* Borde negro */
 .foto {
   flex: 1;
-  min-height: 100px;
-  padding: 12px;
-  border: 4px solid #000000;
+    height: 360px; /* Bien grandes abajo, como las milanesas de la captura */
+    padding: 8px;
+    border: 4px solid #000000;
 }
 
-/* Columna derecha (borde amarillo brillante) */
+.foto img,
+.pizzaimagen {
+  width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
 .aside {
-  flex: 1;
+  flex: 3; /* Ocupa ~30% del ancho a la derecha */
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   gap: 16px;
-  padding: 16px;
+  padding: 12px;
   border: 4px solid #fff200;
 }
 
 /* Borde amarillo anaranjado */
 .videos {
   flex: 1;
-  min-height: 110px;
-  padding: 12px;
+  min-height: 200px;
+  padding: 8px;
   border: 4px solid #fbc531;
 }
+
+.videos iframe {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
 
 .ingredientes {
   width: 100%;
