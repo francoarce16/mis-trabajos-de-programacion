@@ -2,112 +2,83 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Eater&display=swap');
 
-body { background-image:url(https://media.istockphoto.com/id/2173000363/es/vector/fondo-de-pantalla-de-rebanadas-de-pizza-sin-costuras.jpg?s=612x612&w=0&k=20&c=fOHLrjvJ2IR0KU9WMr9AEexv9yUT9FAIhSrazkF4REc=);
-background-attachment: fixed;
-
-
+body {
+  background-color: #0e0e10;
+  background-image: linear-gradient(rgba(14, 14, 16, 0.88), rgba(14, 14, 16, 0.92)),
+    url(https://media.istockphoto.com/id/2173000363/es/vector/fondo-de-pantalla-de-rebanadas-de-pizza-sin-costuras.jpg?s=612x612&w=0&k=20&c=fOHLrjvJ2IR0KU9WMr9AEexv9yUT9FAIhSrazkF4REc=);
+  background-attachment: fixed;
+  color: #f2f2f2;
+  margin: 0;
+  padding: 15px;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
 }
-
-
-
-h1 {  color: #242320;
-    text-decoration: underline;
-    font-family: 'Monoton', cursive;
-    font-size: 30px;
-    font-weight: normal;
-    text-align: center;
-    text-transform: uppercase;
-    margin: 5px;
-    transition: all .3s ease-in-out;
-    padding: 30px;
-
-}
-
-.verde {
-    color:#EBB41C
-;
-    background-color: #FAE78E;
-    text-decoration: underline;
-}
-
-
-.verde{
-  font-family: "Shantell Sans", cursive;
-  font-optical-sizing: auto;
-  font-weight: <weight>;
-  font-style: normal;
-  font-variation-settings:
-    "BNCE" 0,
-    "INFM" 0,
-    "SPAC" 0;
-}
-
-
-.rojo {
-    color: red;
-}
-
-.negro {
-    color: black;
-}
-
-.negro {
-  font-family: "Eater", serif;
-  font-weight: 400;
-  font-style: normal;
-}
-
 
 h1 {
-    font-family: 'Monoton', cursive;
-    font-size: 4rem; /* Este tipo de fuente se aprecia mejor en tamaños grandes */
-    font-weight: normal;
-    text-transform: uppercase;
-    transition: all .5s ease-in-out;
-
+  color: #f5f5f5;
+  font-family: "Snowburst One", system-ui;
+  font-size: 3.2rem;
+  font-weight: 400;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 0 0 12px rgba(220, 38, 38, 0.8), 2px 2px 0px #000000;
+  margin: 5px;
+  padding: 20px;
+  transition: all 0.3s ease-in-out;
 }
 
 h1:hover {
-    color: #E0A01D;
-    background-color: #EDCD51;
+  color: #ff4500;
+  text-shadow: 0 0 18px rgba(255, 69, 0, 0.95);
 }
-
-h1{
-  font-family: "Snowburst One", system-ui;
-  font-weight: 400;
-  font-style: normal;
-}
-
 
 h2 {
   font-family: "Snowburst One", system-ui;
   font-weight: 400;
-  font-style: normal;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
 }
 
+.verde {
+  color: #ff5722;
+  background-color: transparent;
+  text-decoration: none;
+  border-bottom: 2px solid #b91c1c;
+  padding-bottom: 6px;
+}
 
+.blue {
+  color: #ff5722;
+  border-bottom: 2px solid #b91c1c;
+  padding-bottom: 6px;
+}
 
+.rojo {
+  color: #ef4444;
+}
+
+.negro {
+  color: #e5e7eb;
+  font-family: "Eater", serif;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.5px;
+}
 
 header {
-    background-color: #FAE78E;
-    width: 100%;
-   min-height: 110px;
-   padding: 15px 30px;
-   display: flex;
-   align-items: center;
-   justify-content: space-around;
-   padding: 15px;
-
-
-
-
-}
-
-header { display: flex;justify-content: space-around;
+  background: linear-gradient(180deg, #1c1c21 0%, #111114 100%);
+  border: 2px solid #3f3f46;
+  border-bottom: 4px solid #b91c1c;
+  border-radius: 10px;
+  width: 100%;
+  min-height: 110px;
+  padding: 20px 30px;
+  display: flex;
+  justify-content: space-around;
   align-items: center;
   flex-wrap: wrap;
-
-
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.75);
 }
 
 
@@ -144,21 +115,16 @@ footer {
 }
 
 
-.mapa{ width: 500px;
-    height: 500px;
-    border: 0;}
-    .pizzaimagen {width: 1000px;
-    height: auto;}
 
 
-nav {background-color:#F5B025;
-display: flex;justify-content: space-around;
-align-items: center;
-margin-top: 50px;
-padding: 10px;
+.logo {
+  width: 240px;
+  height: 240px;
+  object-fit: contain;
+  border-radius: 50%;
+  border: 3px solid #dc2626;
+  box-shadow: 0 0 22px rgba(220, 38, 38, 0.75), 0 0 40px rgba(236, 115, 30, 0.45);
 }
-
-
 button{color:#AB720A
 ;background-color: #FFDC8F;
 font-size: 25px;
@@ -180,79 +146,44 @@ button:hover{background-color: #F5B356
 /* Contenedor general: coloca section a la izquierda y aside a la derecha */
 .contenedor-principal {
   display: flex;
-  flex-direction: row;
-  gap: 16px;
-  padding: 16px;
-  align-items: stretch;
+  flex-direction: column;
+  gap: 24px;
+  padding: 20px;
   width: 100%;
 }
 
-.section {
-  flex: 7; /* Ocupa ~70% del ancho, igual que en la foto */
+.bloque-ingredientes,
+.bloque-preparacion {
+  width: 100%;
   display: flex;
   flex-direction: column;
-  gap: 16px;
-  padding: 12px;
-  border: 4px solid #eae2b7;
+  gap: 12px;
 }
 
-/* Borde naranja */
 .ingredientes {
   width: 100%;
-  min-height: 120px; /* Más bajito y ancho */
-  padding: 12px 24px;
-  border: 4px solid #fca326;
-}
-/* Borde naranja */
-.preparacion {
-  width: 100%;
-  min-height: 140px;
-  padding: 12px 24px;
-  border: 4px solid #fca326;
+  padding: 18px 24px;
+  border: 3px solid #fca326;
 }
 
-/* Fila inferior dentro de section para las dos .foto */
-.fotos {
+.preparacion {
   width: 100%;
+  padding: 18px 24px;
+  border: 3px solid #fca326;
+}
+
+.fila-videos {
   display: flex;
   flex-direction: row;
   gap: 16px;
-  flex: 1; /* Hace que las fotos crezcan para llenar la parte inferior */
-
-}
-
-/* Borde negro */
-.foto {
-  flex: 1;
-    height: 360px; /* Bien grandes abajo, como las milanesas de la captura */
-    padding: 8px;
-    border: 4px solid #000000;
-}
-
-.foto img,
-.pizzaimagen {
   width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
 }
 
-.aside {
-  flex: 3; /* Ocupa ~30% del ancho a la derecha */
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 12px;
-  border: 4px solid #fff200;
-}
-
-/* Borde amarillo anaranjado */
 .videos {
   flex: 1;
-  min-height: 200px;
+  height: 240px;
   padding: 8px;
-  border: 4px solid #fbc531;
+  border: 3px solid #fbc531;
 }
 
 .videos iframe {
@@ -261,6 +192,27 @@ button:hover{background-color: #F5B356
   display: block;
 }
 
+.fila-fotos {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  width: 100%;
+}
+
+.foto {
+  flex: 1;
+  height: 360px;
+  padding: 8px;
+  border: 3px solid #000000;
+}
+
+.foto img,
+.pizzaimagen {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
 
 
 
@@ -303,52 +255,168 @@ button:hover{background-color: #F5B356
 
 
 
+/* Botones del menú en bordó y cambio de color al pasar el mouse */
 .barra-menu {
-  background-color: #f5b025;
-  display: flex;
+  display: flex !important;
+  flex-direction: row !important;
   flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-  gap: 10px;
-  margin-top: 24px;
-  padding: 12px 18px;
-  border-radius: 10px;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 24px !important;
+  width: 100%;
+  background-color: #121215;
+  border: 1px solid #3f3f46;
+  border-bottom: 3px solid #6b0f1a;
+  margin: 22px 0;
+  padding: 14px 20px;
+  border-radius: 8px;
 }
 
-.btn-nav {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: auto;
-  height: auto;
-  min-height: 38px;
-  padding: 8px 14px;
-  background-color: transparent;
-  color: #2b1d04;
-  border: 1px solid rgba(43, 29, 4, 0.22);
-  border-radius: 8px;
-  font-family: Arial, sans-serif;
-  font-size: 14px;
-  font-weight: 600;
-  line-height: 1.2;
-  text-decoration: none;
+.barra-menu a,
+.barra-menu button,
+.btn-nav,
+.btn-menu,
+.btn-js {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: auto !important;
+  height: auto !important;
+  min-height: 36px;
+  margin: 50px 50px !important; /* Margen extra por si algún estilo pisa el gap */
+  padding: 8px 18px !important;
+  background-color: #6b0f1a !important;
+  color: #f8fafc !important;
+  border: 1px solid #991b1b !important;
+  border-radius: 6px !important;
+  font-family: Arial, sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+  text-decoration: none !important;
   white-space: nowrap;
   cursor: pointer;
-  transition: background-color 0.2s ease, transform 0.15s ease;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+.barra-menu a:hover,
+.barra-menu button:hover,
+.btn-nav:hover,
+.btn-menu:hover,
+.btn-js:hover {
+  background-color: #ea580c !important; /* Cambia a naranja brasa al pasar el mouse */
+  border-color: #fdba74 !important;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+}
+.barra-menu .btn-menu:active,
+.barra-menu .btn-js:active {
+  transform: translateY(0);
+}
+.contenedor-principal {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 20px;
+  width: 100%;
 }
 
-.btn-nav:hover {
-  background-color: rgba(255, 255, 255, 0.35);
-  color: #1a1102;
-  transform: translateY(-1px);
+.bloque-ingredientes,
+.bloque-preparacion {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }
 
-/* Un toque sutil para distinguir los botones que disparan JS */
-.btn-js {
-  background-color: rgba(255, 248, 225, 0.45);
+.ingredientes,
+.preparacion {
+  width: 100%;
+  background-color: rgba(20, 20, 23, 0.92);
+  padding: 18px 24px;
+  border: 2px solid #52525b;
+  border-left: 5px solid #ea580c;
+  border-radius: 8px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.6);
 }
 
+.fila-videos {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  width: 100%;
+}
 
+.videos {
+  flex: 1;
+  height: 240px;
+  padding: 8px;
+  background-color: #18181b;
+  border: 2px solid #52525b;
+  border-radius: 8px;
+}
+
+.videos iframe {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border-radius: 4px;
+}
+
+.fila-fotos {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  width: 100%;
+}
+
+.foto {
+  flex: 1;
+  height: 360px;
+  padding: 8px;
+  background-color: #18181b;
+  border: 2px solid #dc2626;
+  border-radius: 8px;
+}
+
+.foto img,
+.pizzaimagen {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 4px;
+}
+
+/* Tarjetas de recetas */
+.tarjetas {
+  padding: 16px 20px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.card {
+  margin: 10px;
+  background-color: #141417;
+  color: #f4f4f5;
+  border: 1px solid #3f3f46;
+  border-bottom: 3px solid #ea580c;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.75);
+}
+
+.card-title {
+  color: #fb923c;
+  text-transform: capitalize;
+}
+
+.card-text {
+  color: #d4d4d8;
+}
 
 .card-img-top {
   width: 100%;
@@ -356,7 +424,47 @@ button:hover{background-color: #F5B356
   object-fit: cover;
 }
 
+/* Footer con mapa, redes y botón copy */
+footer {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 30px;
+  padding: 24px;
+  background: linear-gradient(180deg, #18181b 0%, #09090b 100%);
+  border-top: 3px solid #dc2626;
+  border-radius: 10px;
+}
 
+.mapa {
+  width: 420px;
+  height: 320px;
+  border: 2px solid #52525b !important;
+  border-radius: 8px;
+}
+
+.sociales {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.redes {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 2px solid #ea580c;
+  padding: 4px;
+  background-color: #18181b;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.redes:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 14px rgba(234, 88, 12, 0.75);
+}
 
 footer .btn-copy-destacado {
   display: inline-flex;
@@ -365,26 +473,37 @@ footer .btn-copy-destacado {
   width: auto !important;
   height: auto !important;
   padding: 10px 24px;
-  background: linear-gradient(135deg, #ec731e, #f5b025);
-  color: #fff8e1;
-  border: 2px solid #2b1d04;
-  border-radius: 999px; /* Forma de pastilla bien moderna */
+  background: linear-gradient(135deg, #b91c1c, #ea580c);
+  color: #ffffff;
+  border: 2px solid #fca5a5;
+  border-radius: 999px;
   font-family: Arial, sans-serif;
   font-size: 15px;
   font-weight: 700;
-  letter-spacing: 0.8px;
+  letter-spacing: 1px;
   text-transform: uppercase;
-  box-shadow: 0 4px 12px rgba(43, 29, 4, 0.25);
+  box-shadow: 0 4px 14px rgba(185, 28, 28, 0.5);
   cursor: pointer;
   transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
 }
 
 footer .btn-copy-destacado:hover {
   transform: translateY(-2px) scale(1.03);
-  box-shadow: 0 7px 16px rgba(43, 29, 4, 0.35);
-  filter: brightness(1.06);
+  box-shadow: 0 7px 20px rgba(234, 88, 12, 0.75);
+  filter: brightness(1.08);
 }
 
 footer .btn-copy-destacado:active {
   transform: translateY(0) scale(0.98);
+}
+
+footer a[href="#header"] {
+  color: #fb923c;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+footer a[href="#header"]:hover {
+  color: #ffffff;
+  text-decoration: underline;
 }
