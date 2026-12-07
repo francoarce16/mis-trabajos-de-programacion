@@ -10,9 +10,6 @@ background-attachment: fixed;
 
 
 
-
-
-
 h1 {  color: #242320;
     text-decoration: underline;
     font-family: 'Monoton', cursive;
@@ -44,10 +41,6 @@ h1 {  color: #242320;
     "INFM" 0,
     "SPAC" 0;
 }
-
-
-
-
 
 
 .rojo {
@@ -133,18 +126,6 @@ header { display: flex;justify-content: space-around;
 
 
           }
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 body {
@@ -319,3 +300,91 @@ button:hover{background-color: #F5B356
 
 
 .card{margin: 10px;justify-content: space-around;    }
+
+
+
+.barra-menu {
+  background-color: #f5b025;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 24px;
+  padding: 12px 18px;
+  border-radius: 10px;
+}
+
+.btn-nav {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  height: auto;
+  min-height: 38px;
+  padding: 8px 14px;
+  background-color: transparent;
+  color: #2b1d04;
+  border: 1px solid rgba(43, 29, 4, 0.22);
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-nav:hover {
+  background-color: rgba(255, 255, 255, 0.35);
+  color: #1a1102;
+  transform: translateY(-1px);
+}
+
+/* Un toque sutil para distinguir los botones que disparan JS */
+.btn-js {
+  background-color: rgba(255, 248, 225, 0.45);
+}
+
+
+
+.card-img-top {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+
+
+footer .btn-copy-destacado {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto !important;
+  height: auto !important;
+  padding: 10px 24px;
+  background: linear-gradient(135deg, #ec731e, #f5b025);
+  color: #fff8e1;
+  border: 2px solid #2b1d04;
+  border-radius: 999px; /* Forma de pastilla bien moderna */
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  box-shadow: 0 4px 12px rgba(43, 29, 4, 0.25);
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+footer .btn-copy-destacado:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 7px 16px rgba(43, 29, 4, 0.35);
+  filter: brightness(1.06);
+}
+
+footer .btn-copy-destacado:active {
+  transform: translateY(0) scale(0.98);
+}

@@ -23,9 +23,6 @@
 
 </div>
 
-    <a href="https://www.paulinacocina.net/masa-para-pizza/21499">paulina cocina</a>
-
-    <a href="https://cremigal.com/pizza-casera/">cremigal</a>
 
   </header>
 
@@ -38,17 +35,13 @@
     </header>
 
     <nav>
-<a href="#footer"> <button type="button" name="button">ir a redes </button>  </a>
-<a target="_blank"  href="contactos.html"><button type="button" name="button">contactos</button>  </a>
-<a href="#"><img src="" alt="">  </a>
-
-
-<a href="#footer"><button type="button" name="button">ir al mapa</button> </a>
-
+      <a href="#footer" class="btn-nav">ir a redes</a>
+        <a target="_blank" href="contactos.html" class="btn-nav">contactos</a>
+        <a href="#footer" class="btn-nav">ir al mapa</a>
+        <button type="button" onclick="bienvenida()" class="btn-nav btn-js">info del sitio</button>
+        <button type="button" onclick="cambiarfondo1()" class="btn-nav btn-js">fondo amarillo</button>
+        <button type="button" onclick="cambiaranaranja()" class="btn-nav btn-js">cambia el titulo a naranja</button>
     </nav>
-    <button    onclick="bienvenida()" type="button" name="button">info del sitio</button>
-    <button onclick="cambiarfondo1()">fondo amarillo</button>
-    <button onclick="cambiaranaranja()">cambia el titulo a naranja</button>
 
 <section  class="carousel">
   <div id="carouselStackedIndicators" class="carousel slide">
@@ -78,6 +71,7 @@
       <button type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
       <button type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
       <button type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+
     </div>
   </div>
 </div>
@@ -88,7 +82,7 @@
       <div class="ingredientes">
         <h2 class="verde">ingredientes</h2>
         <ul>
-          <li class="text-danger">500 gramos de harina 000</li>
+          <li class="negro">500 gramos de harina 000</li>
           <li class="negro">25g de levadura fresca</li>
           <li class="negro">300ml de agua tibia</li>
           <li class="negro">10g de sal</li>
@@ -143,18 +137,18 @@
       <section class="card" >
   <img src="./imagenes/pizzareceta1.jpg" class="card-img-top" alt="...">
   <div class="card-body">
-    <h4 class="card-title">receta pizza 1</h4>
-    <p class="card-text">pizza margarita</p>
+    <h4 class="card-title">pizza margarita</h4>
+    <p class="card-text"> Clásica italiana con salsa de tomate casera, mozzarella fundida, tomates cherry frescos, hojas de albahaca o rúcula y aceitunas negras.</p>
     <a href="#" class="btn-solid theme-primary">ir ala receta</a>
   </div>
 </section>
     </div>
 <div class="receta2   sm:col-12 md:col-6 lg:col-3   ">
   <section class="card" >
-<img src="./imagenes/pizzahippi.jpg" class="card-img-top" alt="...">
+<img src="./imagenes/pizzacrema.avif" class="card-img-top" alt="...">
 <div class="card-body">
-<h4 class="card-title">receta pizza 2</h4>
-<p class="card-text">pizza hippie</p>
+<h4 class="card-title">Pizza Blanca con Hongos</h4>
+<p class="card-text">Base cremosa con quesos fundidos, láminas de hongos dorados al horno, un toque de queso rallado y aceite de oliva.</p>
 <a href="#" class="btn-solid theme-primary">ir ala receta</a>
 </div>
 </section>
@@ -167,8 +161,8 @@
   <section class="card">
 <img src="./imagenes/pizzacrepese.jpg" class="card-img-top" alt="...">
 <div class="card-body">
-<h4 class="card-title">receta pizza 3</h4>
-<p class="card-text">pizza crepese </p>
+<h4 class="card-title">pizza crepesa</h4>
+<p class="card-text">Fresca y liviana, hecha con rodajas de tomate natural, bocconcini de mozzarella, aceite de oliva y hojas de albahaca recién cortadas. </p>
 <a href="#" class="btn-solid theme-primary">ir ala receta</a>
 </div>
 </section>
@@ -179,8 +173,8 @@
       <section class="card" >
   <img src="./imagenes/pizzapretenciosa.jpg" class="card-img-top" alt="...">
   <div class="card-body">
-    <h4 class="card-title">receta pizza 4</h4>
-    <p class="card-text">pizza pretenciosa</p>
+    <h4 class="card-title">pizza pretenciosa</h4>
+    <p class="card-text">Bien cargada y golosa, con abundante mozzarella gratinada, morrones asados, aceitunas y un mix intenso de quesos y especias.</p>
     <a href="#" class="btn-solid theme-primary">ir ala receta</a>
   </div>
 </section>
@@ -206,7 +200,7 @@
     <a target="_blank"  href="https://api.whatsapp.com">  <img class="redes" src="./imagenes/whatsapp.png" alt=""></a>
 
   </div>
-  <h2> web master franco duarte @franks_.16</h2>
+  <button type="button" onclick="copy()" class="btn-copy-destacado">copy</button>
   <br>
   <a href="#header">ir al inicio</a>
 
